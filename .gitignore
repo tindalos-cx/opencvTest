@@ -1,0 +1,31 @@
+# 构建目录
+build/
+cmake-build-*/
+out/
+
+# IDE 缓存（如果你不想上传个人设置）
+# 但通常 .vscode/ 是建议上传的，所以注释掉或视情况
+# .vscode/
+
+# 编译生成的二进制文件（如果在 build 外）
+*.exe
+*.out
+main        # 你的可执行文件名
+
+# 临时文件
+*.o
+*.obj
+*.so
+*.a
+*.log
+
+# CMake 临时文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile        # 生成的 Makefile，不是手写的
+compile_commands.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
